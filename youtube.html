@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>
+  YouTube.com Clone
+</title>
+<link rel="stylesheet" href="/CSS/challenge-styles/general.css">
+<link rel="stylesheet" href="/CSS/challenge-styles/header.css">
+<link rel="stylesheet" href="/CSS/challenge-styles/video.css">
+<link rel="stylesheet" href="/CSS/challenge-styles/sidebar.css">
+</head>
+
+<body>
+<header id="header">
+  <div id="left-section">
+    <img src="/icons/hamburger menu.jpg" id="hamburger-menu">
+    <img src="/icons/youtube-icon.jpg" id="youtube-logo">
+  </div>
+  <div id="middle-section">
+    <input id="search-bar" type="text" placeholder="Search">
+    <div id="search-button">
+      <img src="/icons/search-icon.jpg" class="icon-resize-search">
+      <div>search</div>
+    </div>
+    <button id="voice-search-button">
+      <img src="/icons/mic-icon.jpg" class="icon-resize-voice">
+      <div>Search with your voice</div>
+    </button>
+  </div>
+  <div id="right-section">
+    <div id="battery-button">
+      <img src="/icons/battery-icon.jpg" id="icon-resize-battery">
+    </div>
+    <div id="grid-button">
+      <img src="/icons/grid-icon.jpg" id="icon-resize-grid">
+    </div>
+    <div id="notif-button">
+      <img src="/icons/notif-icon.jpg" id="icon-resize-bell">
+      <div id="notifications-count">3</div>
+    </div>
+    <div id="creator-pfp">
+      <img src="/thumbnails/cat-girl.PNG" id="creator-pfp-resize">
+    </div>
+  </div>
+</header>
+
+<nav id="sidebar">
+  <div class="sidebar-link">
+    <img src="/icons/home-icon.jpg" class="sidebar-icon">
+    <div>Home</div>
+  </div>
+  <div class="sidebar-link">
+    <img src="/icons/compass-icon.jpg" class="sidebar-icon">
+    <div>Explore</div>
+  </div>
+  <div class="sidebar-link">
+    <img src="/icons/subscriptions-icon.jpg" class="sidebar-icon">
+    <div>Subscriptions</div>
+  </div>
+  <div class="sidebar-link">
+    <img src="/icons/originals-icon.jpg" class="sidebar-icon">
+    <div>Orginials</div>
+  </div>
+  <div class="sidebar-link">
+    <img src="/icons/music-icon.jpg" class="sidebar-icon">
+    <div>Home</div>
+  </div>
+  <div class="sidebar-link">
+    <img src="/icons/library-icon.jpg" class="sidebar-icon">
+    <div>Home</div>
+  </div>
+</nav>
+
+<main>
+<section class="video-grid">
+  <div class="video-preview">
+    <div class="thumbnail-row">
+      <img class="thumbnail" src="/thumbnails/japan-japancore.jpg">
+      <div class="video-time"> 14:20</div>
+    </div>
+
+ <!--This is my failed attempt at a pop up tooltip. look up later-->
+    <div class="video-info-grid">
+      <div class="channel-picture">
+        <div class="profile-picture-containter">
+          <img src="/thumbnails/cat-girl.PNG" class="resize">
+          <div class="channel-tooltip">
+            <img src="/thumbnails/cat-girl.PNG" class="channel-tooltip-picture">
+            <div>
+              <div class="channel-tooltip-name">
+                Marques Brownlee
+              </div>
+              <div class="channel-tooltip-stats">
+                15M subscribers
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="video-info">
+        <p class="video-title">
+        Talking Tech and Ai with Google CEO Sundar Pichai!
+        </p>
+        <p class="video-author">
+        Marques Brownlee
+        </p>
+        <p class="video-stats">
+        3.4M views &#183; 6 months ago
+        </p>
+        </div>
+      </div>
+  </div>
+
+
+  <div class="video-preview">
+    <div class="thumbnail-row">
+      <img class="thumbnail" src="/thumbnails/japancore japan.jpg">
+      <div class="video-time">9:13</div>
+    </div>
+
+    <div class="video-info-grid">
+      <div class="channel-picture">
+        <img src="/thumbnails/yellow-flower.jpg" id="yellow-resize">
+      </div>
+      <div class="video-info">
+        <p class="video-title">
+        Try Not to Laugh Challenge #9
+        </p>
+        <p class="video-author">
+        Markiplier
+        </p>
+        <p class="video-stats">
+        19M views &#183; 4 years ago
+        </p>
+        </div>
+      </div>
+  </div>
+
+  <div class="video-preview">
+    <div class="thumbnail-row">
+      <img class="thumbnail" src="/thumbnails/japan-japancore.jpg">
+      <div class="video-time">14:20</div>
+    </div>
+
+    <div class="video-info-grid">
+      <div class="channel-picture">
+        <img src="/thumbnails/cat-girl.PNG" class="resize">
+      </div>
+      <div class="video-info">
+        <p class="video-title">
+        Talking Tech and Ai with Google CEO Sundar Pichai!
+        </p>
+        <p class="video-author">
+        Marques Brownlee
+        </p>
+        <p class="video-stats">
+        3.4M views &#183; 6 months ago
+        </p>
+        </div>
+      </div>
+  </div>
+
+
+  <div class="video-preview">
+    <div class="thumbnail-row">
+      <img class="thumbnail" src="/thumbnails/japancore japan.jpg">
+      <div class="video-time">9:13</div>
+    </div>
+
+    <div class="video-info-grid">
+      <div class="channel-picture">
+        <img src="/thumbnails/yellow-flower.jpg" id="yellow-resize">
+      </div>
+      <div class="video-info">
+        <p class="video-title">
+        Try Not to Laugh Challenge #9
+        </p>
+        <p class="video-author">
+        Markiplier
+        </p>
+        <p class="video-stats">
+        19M views &#183; 4 years ago
+        </p>
+        </div>
+      </div>
+  </div>
+
+  <div class="video-preview">
+    <div class="thumbnail-row">
+      <img class="thumbnail" src="/thumbnails/japan-japancore.jpg">
+      <div class="video-time">14:20</div>
+    </div>
+
+    <div class="video-info-grid">
+      <div class="channel-picture">
+        <img src="/thumbnails/cat-girl.PNG" class="resize">
+      </div>
+      <div class="video-info">
+        <p class="video-title">
+        Talking Tech and Ai with Google CEO Sundar Pichai!
+        </p>
+        <p class="video-author">
+        Marques Brownlee
+        </p>
+        <p class="video-stats">
+        3.4M views &#183; 6 months ago
+        </p>
+        </div>
+      </div>
+  </div>
+
+
+  <div class="video-preview">
+    <div class="thumbnail-row">
+      <img class="thumbnail" src="/thumbnails/japancore japan.jpg">
+      <div class="video-time">9:13</div>
+    </div>
+
+    <div class="video-info-grid">
+      <div class="channel-picture">
+        <img src="/thumbnails/yellow-flower.jpg" id="yellow-resize">
+      </div>
+      <div class="video-info">
+        <p class="video-title">
+        Try Not to Laugh Challenge #9
+        </p>
+        <p class="video-author">
+        Markiplier
+        </p>
+        <p class="video-stats">
+        19M views &#183; 4 years ago
+        </p>
+        </div>
+      </div>
+  </div>
+</section>
+</main>
+</body>
+</html>
+
